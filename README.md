@@ -10,8 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kessad-dhia-8380b932a/">LinkedIn</a> ·
-  <a href="mailto:kessad.meddhiaeddine@gmail.com">Email</a> ·
-  <a href="https://physica-omega.vercel.app">Physica</a>
+  <a href="mailto:kessad.meddhiaeddine@gmail.com">Email</a>
 </p>
 
 ## 🔬 Current research · Nonlinear optical waveguides
@@ -28,7 +27,6 @@ Longer term, I want to pursue a **PhD in silicon photonics**, with a focus on **
 | --- | --- |
 | [ECG arrhythmia detection on FPGA](https://github.com/DhiaKessad/ecg-cnn-fpga-deployment) | Implemented a neural network for ECG classification in **Verilog** and validated it on a **Xilinx Virtex-6 FPGA**. |
 | **Pipelined MNIST accelerator** | Built a fully pipelined inference accelerator running at **150 MHz** with **6.08 µs latency**. |
-| [Physica](https://physica-omega.vercel.app) | Built an interactive physics quiz site. [Explore the code ↗](https://github.com/DhiaKessad/physica) |
 
 ## 🛠️ Languages and tools
 
