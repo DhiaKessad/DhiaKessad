@@ -15,9 +15,7 @@
 
 ## 🔬 Current research · Nonlinear optical waveguides
 
-For my M1 research project at the **Centre de Nanosciences et de Nanotechnologies (C2N)**, I’m studying how waveguide dispersion affects **four-wave mixing**. The question I’m working on is simple to state: *for a given pump wavelength, which signal and idler wavelengths stay in phase as they travel through the guide?*
-
-My project connects guided-mode simulations with a Python model. I’ll use the simulations to extract the effective index as a function of wavelength, then use that dispersion data to identify phase-matched wavelength combinations.
+For my M1 research project, I’m studying how waveguide dispersion affects **four-wave mixing**. The question I’m working on is simple to state: *for a given pump wavelength, which signal and idler wavelengths stay in phase as they travel through the guide?*
 
 Longer term, I want to pursue a **PhD in silicon photonics**, with a focus on **optical interconnects for AI hardware**.
 
